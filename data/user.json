@@ -1,0 +1,9 @@
+[
+    {
+        "id": "U-1",
+        "name": "System Admin",
+        "username": "admin",
+        "password": "admin123",
+        "role": "ADMIN"
+    }
+]

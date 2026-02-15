@@ -1,0 +1,15 @@
+/*{
+    "java.project.referencedLibraries": [
+        "lib/gson-2.10.1.jar",
+        "lib/core-3.5.2.jar",
+        "lib/javase-3.5.2.jar"
+    ]
+}*/
+{
+    "java.project.referencedLibraries": [
+        "lib/gson-2.10.1.jar",
+        "lib/core-3.5.2.jar",
+        "lib/javase-3.5.2.jar",
+        "lib/itextpdf-5.5.13.jar"
+    ]
+}

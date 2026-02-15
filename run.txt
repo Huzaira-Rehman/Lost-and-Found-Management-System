@@ -1,0 +1,9 @@
+javac -cp ".;..\..\..\lib\gson-2.10.1.jar;..\..\..\lib\core-3.5.2.jar;..\..\..\lib\javase-3.5.2.jar;..\..\..\lib\itextpdf-5.5.13.jar" $s
+
+
+java -cp ".;..\..\..\lib\gson-2.10.1.jar;..\..\..\lib\core-3.5.2.jar;..\..\..\lib\javase-3.5.2.jar;..\..\..\lib\itextpdf-5.5.13.jar" com.lostfound.App
+
+
+$s = (Get-ChildItem -Recurse -Filter *.java).FullName
+javac -cp ".;..\..\..\lib\gson-2.10.1.jar;..\..\..\lib\core-3.5.2.jar;..\..\..\lib\javase-3.5.2.jar;..\..\..\lib\itextpdf-5.5.13.jar" $s
+
